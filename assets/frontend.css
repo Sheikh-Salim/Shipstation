@@ -1,0 +1,245 @@
+.shipstation-orders,
+.shipstation-rates,
+.shipstation-carriers,
+.shipstation-stores,
+.shipstation-warehouses,
+.shipstation-products {
+    margin: 20px 0;
+}
+
+.shipstation-orders table,
+.shipstation-carriers table,
+.shipstation-stores table,
+.shipstation-warehouses table,
+.shipstation-products table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 15px 0;
+    background: #fff;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.shipstation-orders th,
+.shipstation-orders td,
+.shipstation-carriers th,
+.shipstation-carriers td,
+.shipstation-stores th,
+.shipstation-stores td,
+.shipstation-warehouses th,
+.shipstation-warehouses td,
+.shipstation-products th,
+.shipstation-products td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #eee;
+}
+
+.shipstation-orders th,
+.shipstation-carriers th,
+.shipstation-stores th,
+.shipstation-warehouses th,
+.shipstation-products th {
+    background-color: #f8f9fa;
+    font-weight: 600;
+    color: #333;
+    border-bottom: 2px solid #dee2e6;
+}
+
+.shipstation-orders tr:hover,
+.shipstation-carriers tr:hover,
+.shipstation-stores tr:hover,
+.shipstation-warehouses tr:hover,
+.shipstation-products tr:hover {
+    background-color: #f5f5f5;
+}
+
+/* Rates form styling */
+.shipstation-rates .form-table {
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    padding: 20px;
+    margin: 20px 0;
+}
+
+.shipstation-rates .form-table th {
+    width: 150px;
+    font-weight: 600;
+    color: #333;
+    padding: 10px 0;
+}
+
+.shipstation-rates .form-table td {
+    padding: 10px 0;
+}
+
+.shipstation-rates input,
+.shipstation-rates select {
+    width: 200px;
+    padding: 8px 12px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+.shipstation-rates input:focus,
+.shipstation-rates select:focus {
+    outline: none;
+    border-color: #0073aa;
+    box-shadow: 0 0 0 2px rgba(0, 115, 170, 0.2);
+}
+
+.shipstation-rates .button-primary {
+    background: #0073aa;
+    border: 1px solid #0073aa;
+    color: #fff;
+    padding: 10px 20px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+    text-decoration: none;
+    display: inline-block;
+    margin-top: 10px;
+}
+
+.shipstation-rates .button-primary:hover {
+    background: #005a87;
+    border-color: #005a87;
+}
+
+/* Rate results */
+.shipstation-rates h4 {
+    color: #333;
+    margin: 20px 0 10px 0;
+}
+
+.shipstation-rates .rate-results {
+    background: #f8f9fa;
+    border: 1px solid #dee2e6;
+    border-radius: 4px;
+    padding: 15px;
+    margin: 15px 0;
+}
+
+.shipstation-rates .rate-results table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.shipstation-rates .rate-results th,
+.shipstation-rates .rate-results td {
+    padding: 8px 12px;
+    text-align: left;
+    border-bottom: 1px solid #dee2e6;
+}
+
+.shipstation-rates .rate-results th {
+    background-color: #e9ecef;
+    font-weight: 600;
+}
+
+/* Error and success messages */
+.shipstation-error {
+    background: #f8d7da;
+    color: #721c24;
+    padding: 12px;
+    border-radius: 4px;
+    margin: 15px 0;
+    border: 1px solid #f5c6cb;
+}
+
+.shipstation-success {
+    background: #d4edda;
+    color: #155724;
+    padding: 12px;
+    border-radius: 4px;
+    margin: 15px 0;
+    border: 1px solid #c3e6cb;
+}
+
+/* Loading indicator */
+.shipstation-loading {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px;
+    color: #666;
+}
+
+.shipstation-loading::before {
+    content: '';
+    width: 20px;
+    height: 20px;
+    border: 2px solid #ddd;
+    border-top: 2px solid #0073aa;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+    margin-right: 10px;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    .shipstation-orders table,
+    .shipstation-carriers table,
+    .shipstation-stores table,
+    .shipstation-warehouses table,
+    .shipstation-products table {
+        font-size: 14px;
+    }
+    
+    .shipstation-orders th,
+    .shipstation-orders td,
+    .shipstation-carriers th,
+    .shipstation-carriers td,
+    .shipstation-stores th,
+    .shipstation-stores td,
+    .shipstation-warehouses th,
+    .shipstation-warehouses td,
+    .shipstation-products th,
+    .shipstation-products td {
+        padding: 8px;
+    }
+    
+    .shipstation-rates .form-table {
+        padding: 15px;
+    }
+    
+    .shipstation-rates .form-table th {
+        width: 100px;
+        font-size: 14px;
+    }
+    
+    .shipstation-rates input,
+    .shipstation-rates select {
+        width: 150px;
+    }
+}
+
+/* Print styles */
+@media print {
+    .shipstation-orders,
+    .shipstation-carriers,
+    .shipstation-stores,
+    .shipstation-warehouses,
+    .shipstation-products {
+        background: #fff;
+    }
+    
+    .shipstation-orders table,
+    .shipstation-carriers table,
+    .shipstation-stores table,
+    .shipstation-warehouses table,
+    .shipstation-products table {
+        box-shadow: none;
+        border: 1px solid #000;
+    }
+    
+    .shipstation-rates .form-table {
+        display: none;
+    }
+}
